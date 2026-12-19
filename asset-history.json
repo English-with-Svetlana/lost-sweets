@@ -1,0 +1,201 @@
+{
+  "retentionDays": 30,
+  "obsoleteByteLimit": 209715200,
+  "assets": {
+    "Fraunces-variable.7dc0dd18aeeae320.woff2": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 195012
+    },
+    "apples.6b190caa9e5d33d1.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 19242
+    },
+    "background-arctic-new.39eae76847687bd6.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 173206
+    },
+    "basket-back.0f2da9019ef16e30.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 57688
+    },
+    "basket-front.f265b7cc8f00d622.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 34486
+    },
+    "bear-happy.7e2e39357a726075.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 54486
+    },
+    "birds.ee46d7e085debf06.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 26270
+    },
+    "boy.0b56f8e86a76cd61.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 23862
+    },
+    "cat.8306c0ac23f59875.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 20722
+    },
+    "compat.3732b025d73ff22b.css": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 10057
+    },
+    "dig-0.32a49ce0a48bda5c.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 44024
+    },
+    "dig-1.b43f3f9131dcc7aa.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 44860
+    },
+    "dig-2.6183bc7cbfd32be5.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 41950
+    },
+    "dig-3.e945652fbdff5dba.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 48332
+    },
+    "dig-4.1e7a6ba15cfa6545.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 48354
+    },
+    "dig-5.7a80e582f66347bf.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 50138
+    },
+    "dig-6.541e6fb82f41e497.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 43228
+    },
+    "dig-7.e5cb0409ed672795.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 44466
+    },
+    "dig-snow.7a7a155a09d5ea28.mp3": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 16657
+    },
+    "game.4ae07d41954ea850.js": {
+      "lastUsed": 1796660610000,
+      "obsoleteSince": 1796660610000,
+      "bytes": 12983
+    },
+    "game.5f51393c7cbc659a.js": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": 1797690263469,
+      "bytes": 12750
+    },
+    "game.7f95c87d50585fa4.js": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 16545
+    },
+    "game.bc530a271cc01e55.css": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 8860
+    },
+    "game.c0fffe94a8b3e3a6.css": {
+      "lastUsed": 1796399702000,
+      "obsoleteSince": 1796399702000,
+      "bytes": 8833
+    },
+    "girl.ce52ca850dd9778e.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 27804
+    },
+    "ice-floe.0b9a3b9cbdc9a616.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 23828
+    },
+    "shovel-snow.77b2621d62bddc5b.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 20900
+    },
+    "snow-0.25897edca8b7e376.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 4172
+    },
+    "snow-1.1ccbfe69a98301a4.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 4886
+    },
+    "sweet-0.1a139773c4428468.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 24190
+    },
+    "sweet-1.505cf41a9cb3ee41.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 24476
+    },
+    "sweet-2.fd3d2f8a421e481d.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 22988
+    },
+    "sweet-3.5fbaf93b30022381.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 26160
+    },
+    "sweet-4.182d542ee2fd69da.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 12864
+    },
+    "sweet-5.5c1149ad12e384cb.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 17794
+    },
+    "ui-button.9e8ad6e73c1358f8.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 52166
+    },
+    "ui-panel-horizontal.90ef655747745e8c.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 28120
+    },
+    "ui-panel-square.74ea2e9918f7ec7d.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 99262
+    },
+    "ui-trophy.b6303ba033428a5f.webp": {
+      "lastUsed": 1797690263469,
+      "obsoleteSince": null,
+      "bytes": 30464
+    }
+  }
+}
